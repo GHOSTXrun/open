@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenCompute 预览</title>
+  <script>
+    const preview = new URL("./Preview.html", location.href);
+    preview.search = location.search;
+    preview.hash = location.hash || "#/";
+    location.replace(preview.href);
+  </script>
+</head>
+<body>
+  <a href="./Preview.html#/">打开 OpenCompute 预览</a>
+</body>
+</html>
