@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenCompute · every coin trains its own AI</title>
+<meta name="description" content="Launch a coin with its own AI model. Trading pays for the GPU, the GPU keeps training the model. Watch the machine live, talk to the model, see it improve.">
+<meta name="theme-color" content="#050607">
+<link rel="icon" href="/img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=JetBrains+Mono:wght@400;500;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div class="strip" id="strip">
+  <span class="st-s" id="st-status"><i></i>CONNECTING</span>
+  <div class="st-d" id="st-data"></div>
+  <div class="st-l"><a href="/docs/api" data-link>API</a><a href="/docs" data-link>Docs</a><a href="/docs/risks" data-link>Risks</a><a href="https://x.com/opencomputent" target="_blank" rel="noopener">X @opencomputent</a></div>
+</div>
+<header class="bar">
+  <a class="logo" href="/" data-link><img src="/img/logo.png" alt="" width="34" height="34"><b>OPENCOMPUTE</b></a>
+  <nav id="nav">
+    <a href="/models" data-link data-nav="models">Models</a>
+    <a href="/chat" data-link data-nav="chat">Chat</a>
+    <a href="/docs" data-link data-nav="docs">Docs</a>
+    <a href="/docs/api" data-link data-nav="api">API</a>
+    <a href="/account" data-link data-nav="account">Account</a>
+    <a href="/me" data-link data-nav="me">My models</a>
+  </nav>
+  <div class="find"><input id="find" placeholder="Search models" autocomplete="off" spellcheck="false"><kbd>/</kbd><div class="find-r" id="find-r" hidden></div></div>
+  <div class="bar-r">
+    <a class="xbtn" href="https://x.com/opencomputent" target="_blank" rel="noopener" title="OpenCompute on X" aria-label="OpenCompute on X"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <button class="chip btnchip" id="bal-chip" title="Account balance">BALANCE <b>—</b></button>
+    <button class="btn ghost" id="swap-btn">Swap</button>
+    <button class="btn ghost" id="wallet-btn">Connect wallet</button>
+    <a class="btn" href="/launch" data-link>+ Launch</a>
+  </div>
+</header>
+<main id="view"></main>
+<footer class="ft">
+  <div class="ft-in">
+    <div class="ft-b">
+      <a class="logo" href="/" data-link><img src="/img/logo.png" alt="" width="34" height="34"><b>OPENCOMPUTE</b></a>
+      <p>Every model here has its own rented GPU and keeps training on it. Pay for the machine with a coin's trading, or from an account balance with no coin at all.</p>
+      <div class="ft-st" id="ft-status"><i></i><span>Connecting…</span></div>
+    </div>
+    <div class="ft-c"><h5>PRODUCT</h5><a href="/models" data-link>Models</a><a href="/chat" data-link>Chat</a><a href="/launch" data-link>Launch a model</a><a href="/me" data-link>My models</a><a href="/account" data-link>Account balance</a><button class="ft-a" id="ft-swap">Swap</button></div>
+    <div class="ft-c"><h5>DEVELOPERS</h5><a href="/docs/api" data-link>API overview</a><a href="/docs/api-chat" data-link>Chat endpoint</a><a href="/docs/api-models" data-link>Models endpoint</a><a href="/account" data-link>API keys</a><a href="/docs/api-errors" data-link>Errors and limits</a></div>
+    <div class="ft-c"><h5>LEARN</h5><a href="/docs" data-link>Introduction</a><a href="/docs/loop" data-link>How it works</a><a href="/docs/training" data-link>How models train</a><a href="/docs/fuel" data-link>GPU budget</a><a href="/docs/risks" data-link>Custody and risks</a><a href="https://x.com/opencomputent" target="_blank" rel="noopener">X @opencomputent</a></div>
+    <div class="ft-n"><h5>NETWORK</h5><div id="ft-net"></div></div>
+  </div>
+  <div class="ft-bot">
+    <span>Each coin's creator wallet is held by the platform so its rewards can pay for its GPU. Coins can go to zero. Model answers can be wrong.</span>
+    <span id="foot-status"></span>
+  </div>
+</footer>
+<div id="modal" hidden></div>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
